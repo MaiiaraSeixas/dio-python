@@ -1,0 +1,6 @@
+# Pastas de cache do Python e Pytest
+__pycache__/
+.pytest_cache/
+
+# Arquivos de teste
+test_bancario.py
