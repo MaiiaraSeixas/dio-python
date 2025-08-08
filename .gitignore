@@ -1,0 +1,23 @@
+# Pastas e arquivos gerados pelo Python
+__pycache__/
+*.pyc
+
+# Ambiente virtual do Poetry
+.venv/
+venv/
+.env
+
+# Arquivos de log e cache do Pytest
+.pytest_cache/
+htmlcov/
+.tox/
+
+# Logs e caches de outros programas
+*.log
+.DS_Store
+
+# Outros arquivos do projeto
+poetry.lock
+
+# Arquivos de despejo de memória
+bash.exe.stackdump

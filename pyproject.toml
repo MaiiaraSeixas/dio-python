@@ -1,0 +1,28 @@
+[tool.poetry]
+name = "Desafio 05"
+version = "0.1.0"
+description = ""
+authors = ["Maiara <maiarasmendes21@gmail.com>"]
+
+[tool.poetry.dependencies]
+python = "^3.12"
+fastapi = "^0.104.1"
+uvicorn = "^0.24.0.post1"
+pydantic = "^2.5.1"
+pytest = "^7.4.3"
+httpx = "^0.25.1"
+pytest-asyncio = "^0.21.1"
+
+# Adicione esta nova seção
+pymongo = ">=4.6.0"
+motor = "^3.7.1"
+pydantic-settings = "^2.10.1"
+[[tool.poetry.packages]]
+include = "store"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
